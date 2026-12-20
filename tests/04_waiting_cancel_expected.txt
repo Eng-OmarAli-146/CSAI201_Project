@@ -1,0 +1,23 @@
+FT RID QT WT ST AT TID LID
+4 42 1 0 1 1 1 2
+5 40 1 0 1 1 3 1
+5 46 1 0 1 1 2 1
+9 44 2 3 5 5 2 1
+9 47 5 0 5 5 3 1
+
+Requests: 7 [NR: 5, SR: 1, UR: 1]
+Completed: 5 [NR: 3, SR: 1, UR: 1]
+Cancelled: 2
+Locations: 3
+Technicians: 3 [Specialist: 1, General: 2]
+Average waiting time: 0.60
+Average resolution time: 4.40
+Average busy time: 6.33
+Simulation time: 9
+Average utilisation: 70.37%
+
+Individual busy times: technician 1 = 3; technician 2 = 8; technician 3 = 8. Total = 19 minutes.
+Tickets by location: CSAI = 6, LAB1 = 1, ADMIN = 0
+Completed by location: CSAI = 4, LAB1 = 1, ADMIN = 0
+Tickets by category: B = 6, H = 1
+Completed by category: B = 4, H = 1
