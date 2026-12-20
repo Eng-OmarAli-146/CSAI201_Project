@@ -1,0 +1,4 @@
+itsupport
+*.o
+result*.txt
+out*.txt
