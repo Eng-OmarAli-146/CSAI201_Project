@@ -4,9 +4,6 @@ CSAI 201 – Phase 2. Deterministic time-driven simulation of a centralized univ
 IT support unit: ticket scheduling (NR / SR / UR), skill-based technician assignment,
 cancellations, statistics and file input/output.
 
-> 📖 **[TEAM_GUIDE.md](TEAM_GUIDE.md)** — دليل كامل بالعربي: توزيع الملفات على
-> الفريق، شرح كل ملف، وشرح الكود كله للمذاكرة الذاتية.
-> 📄 **[TEAM_GUIDE.pdf](TEAM_GUIDE.pdf)** — نفس الدليل كملف PDF جاهز للطباعة.
 
 ## Build
 
